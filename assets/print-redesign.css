@@ -193,3 +193,5 @@ html[data-locale="ru"] .hero .hero-title{font-family:Impact,"Arial Narrow",Arial
 @media(max-width:767px){.hero .hero-copy{padding-top:110px;padding-bottom:38px;}.hero .hero-title{font-size:23vw;line-height:1.55;margin:10px 0 12px;}.hero .hero-title .title-line,.hero .hero-title .reality{transform:scaleY(1.6);transform-origin:top left;}.hero .hero-title .reality{font-size:1.07em;}html[data-locale="ru"] .hero .hero-title{font-size:9vw;line-height:1.55;}.hero .hero-description{margin-top:8px;}.service::after{top:38px;left:0;width:72px;height:72px;}:root:has(.hero) .site-header .logo::before{font-size:25px;}}
 
 :root:has(.hero) .site-header .locale-switch{border-radius:0;}
+
+@media(max-width:767px){.hero .hero-title{line-height:.9;}.hero .hero-title .title-line{line-height:.9;margin-bottom:.55em;transform:scaleY(1.6);}.hero .hero-title .reality{transform:scale(1.18,1.6);}html[data-locale="ru"] .hero .hero-title{line-height:.9;}html[data-locale="ru"] .hero .hero-title .reality{transform:scaleY(1.6);}}
