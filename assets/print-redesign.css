@@ -195,3 +195,10 @@ html[data-locale="ru"] .hero .hero-title{font-family:Impact,"Arial Narrow",Arial
 :root:has(.hero) .site-header .locale-switch{border-radius:0;}
 
 @media(max-width:767px){.hero .hero-title{line-height:.9;}.hero .hero-title .title-line{line-height:.9;margin-bottom:.55em;transform:scaleY(1.6);}.hero .hero-title .reality{transform:scale(1.18,1.6);}html[data-locale="ru"] .hero .hero-title{line-height:.9;}html[data-locale="ru"] .hero .hero-title .reality{transform:scaleY(1.6);}}
+
+/* The approved poster headline is an actual ink artwork, with live semantic text retained. */
+.hero .hero-copy{padding-top:120px;}
+.hero .hero-copy::before{content:"INDEPENDENT AI PRODUCTION STUDIO";display:block;position:relative;z-index:3;font:700 11px/1.5 Inter,Arial,sans-serif;letter-spacing:.13em;margin-bottom:24px;color:#111a12;}
+.hero .hero-title{background:url("/assets/parallel-print-headline.webp") center/contain no-repeat!important;aspect-ratio:1681/935;width:100%;height:auto!important;min-height:0;line-height:0!important;font-size:0!important;padding:0!important;margin:0 0 26px!important;mask:none!important;-webkit-mask:none!important;filter:none!important;text-shadow:none!important;}
+.hero .hero-title .title-line,.hero .hero-title .reality{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%);white-space:nowrap;transform:none!important;margin:0!important;font-size:1px!important;}
+@media(max-width:767px){.hero .hero-copy{padding-top:110px;padding-bottom:38px;}.hero .hero-copy::before{font-size:9px;letter-spacing:.1em;margin-bottom:20px;}.hero .hero-title{margin-bottom:26px!important;}}
